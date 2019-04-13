@@ -1,5 +1,6 @@
-# Introduction
+* Introduction
 
-# Current Work
-## In Progress
-## Backlog
+* Current Development
+  * In Progress
+  * Backlog
+  * Complete
